@@ -1,6 +1,8 @@
 #pragma once
 #include "ilogger.hpp"
 #include "info_logger.hpp"
+#include "debug_logger.hpp"
+#include "error_logger.hpp"
 
 class ILoggerFactory {
     public: 
